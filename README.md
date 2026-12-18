@@ -1,6 +1,6 @@
 # Action Equity
 
-**[Try the interactive tools](https://carefulcamel61097.github.io/action-equity/)** -- look up hand rankings on any board, explore ranges, and simulate hands against opponent ranges.
+**[Try the interactive tools](https://thabiso-epema.github.io/action-equity/)** -- look up hand rankings on any board, explore ranges, and simulate hands against opponent ranges.
 
 ## The Problem with Raw Equity
 
@@ -113,7 +113,7 @@ Preflop rankings use stratified opponent sampling with 1 million iterations per 
 
 ## Interactive Tools
 
-The **[interactive tools page](https://carefulcamel61097.github.io/action-equity/)** lets you:
+The **[interactive tools page](https://thabiso-epema.github.io/action-equity/)** lets you:
 
 - **Look up rankings** on any short deck board (preflop, flop, turn, or river)
 - **View all suit combinations** separately -- see how Jc Tc (flush draw) differs from Js Ts (off-board suits) on the same board
